@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms puncher_kit_reentrancy_blocked
+#print axioms puncher_kit_underpaid_rejected
+#print axioms puncher_kit_zero_owner_rejected
+#print axioms puncher_kit_mint_preserves_cap
+#print axioms puncher_kit_mint_conserves_supply_diff
+end LeanVerify
